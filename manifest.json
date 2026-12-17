@@ -1,18 +1,11 @@
 {
   "name": "Daily Ranked",
   "short_name": "Daily Ranked",
-  "description": "Ежедневный трекер 3 ranked игр.",
+  "description": "Минималистичный трекер ежедневной цели — 3 игры в ranked.",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#080a0f",
-  "theme_color": "#0b0d12",
-  "orientation": "portrait",
-  "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
+  "theme_color": "#080a0f",
+  "orientation": "portrait"
 }
