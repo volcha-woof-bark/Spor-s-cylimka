@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="Daily Ranked — трекер ежедневных 3 ранкед игр.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <title>Daily Ranked</title>
+</head>
+
+<body>
+  <main class="app-shell">
+
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">DAILY / RANKED</p>
+        <h1>3 GAMES</h1>
+      </div>
+
+      <button class="icon-button" id="settingsButton"
+              aria-label="Открыть настройки"
+              title="Настройки">
+
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 8.6a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8Z"/>
+          <path d="m19.4 13.2 1.2.9-1.6 2.8-1.4-.6a7.7 7.7 0 0 1-1.6.9l-.2 1.5h-3.2l-.2-1.5a7.7 7.7 0 0 1-1.6-.9l-1.4.6-1.6-2.8 1.2-.9a7.8 7.8 0 0 1 0-2.4l-1.2-.9 1.6-2.8 1.4.6a7.7 7.7 0 0 1 1.6-.9l.2-1.5h3.2l.2 1.5a7.7 7.7 0 0 1 1.6.9l1.4-.6 1.6 2.8-1.2.9a7.8 7.8 0 0 1 0 2.4Z"/>
+        </svg>
+
+      </button>
+    </header>
+
+
+    <section class="hero-card" id="heroCard">
+
+      <div class="corner corner-tl"></div>
+      <div class="corner corner-br"></div>
+
+      <div class="date-row">
+        <span id="todayLabel">17 DECEMBER 2026</span>
+        <span class="status-dot" id="statusDot"></span>
+      </div>
+
+
+      <div class="progress-area">
+
+        <div class="progress-number">
+          <span id="gameCount">0</span>
+          <span class="muted"> / 3</span>
+        </div>
+
+        <div class="progress-label" id="progressLabel">
+          RANKED GAMES REQUIRED
+        </div>
+
+      </div>
+
+
+      <button class="complete-button" id="completeButton">
+
+        <span id="buttonText">
+          MARK COMPLETE
+        </span>
+
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 12h13M13 7l5 5-5 5"/>
+        </svg>
+
+      </button>
+
+    </section>
+
+
+    <section class="stats-grid" aria-label="Статистика">
+
+      <article class="stat-card">
+        <span class="stat-label">CURRENT STREAK</span>
+        <strong id="currentStreak">0</strong>
+        <span class="stat-unit">DAYS</span>
+      </article>
+
+      <article class="stat-card">
+        <span class="stat-label">BEST STREAK</span>
+        <strong id="bestStreak">0</strong>
+        <span class="stat-unit">DAYS</span>
+      </article>
+
+    </section>
+
+
+    <section class="calendar-section">
+
+      <div class="section-heading">
+
+        <div>
+          <p class="eyebrow">HISTORY</p>
+          <h2 id="monthTitle">DECEMBER 2026</h2>
+        </div>
+
+        <div class="calendar-nav">
+
+          <button class="nav-button"
+                  id="prevMonth"
+                  aria-label="Предыдущий месяц">
+            ‹
+          </button>
+
+          <button class="nav-button"
+                  id="nextMonth"
+                  aria-label="Следующий месяц">
+            ›
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <div class="weekdays">
+        <span>M</span>
+        <span>T</span>
+        <span>W</span>
+        <span>T</span>
+        <span>F</span>
+        <span>S</span>
+        <span>S</span>
+      </div>
+
+
+      <div class="calendar" id="calendar"></div>
+
+    </section>
+
+
+    <footer>
+
+      <span>LOCAL DATA</span>
+
+      <span class="footer-line"></span>
+
+      <span>NO ACCOUNT REQUIRED</span>
+
+    </footer>
+
+  </main>
+
+
+  <div class="modal-backdrop" id="settingsModal" hidden>
+
+    <section class="modal"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="settingsTitle">
+
+      <div class="section-heading">
+
+        <div>
+          <p class="eyebrow">SYSTEM</p>
+          <h2 id="settingsTitle">SETTINGS</h2>
+        </div>
+
+        <button class="nav-button"
+                id="closeSettings"
+                aria-label="Закрыть">
+          ×
+        </button>
+
+      </div>
+
+
+      <p class="modal-text">
+        Прогресс хранится только в памяти этого браузера на этом устройстве.
+      </p>
+
+
+      <button class="secondary-button" id="exportButton">
+        EXPORT DATA
+      </button>
+
+
+      <button class="danger-button" id="resetButton">
+        RESET ALL DATA
+      </button>
+
+    </section>
+
+  </div>
+
+
+  <script src="app.js"></script>
+
+</body>
+</html>
